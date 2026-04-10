@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (contains API keys!)
+.env
+
+# Database files
+data/*.db
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+temp/
+*.log
+test_output.txt
+run-error.txt
+runtime-log.txt
+conversation_history.txt
