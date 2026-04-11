@@ -1,6 +1,7 @@
 export interface ChatMessage {
   role: 'user' | 'assistant' | 'system' | 'tool';
-  content: string;
+  content: string | null;
+  thought?: string;
   name?: string;
   tool_call_id?: string;
   tool_calls?: ToolCall[];
@@ -9,6 +10,7 @@ export interface ChatMessage {
 export interface ToolCall {
   id: string;
   type: 'function';
+  thought_signature?: string;
   function: {
     name: string;
     arguments: string;
@@ -17,6 +19,7 @@ export interface ToolCall {
 
 export interface ProviderResponse {
   content: string | null;
+  thought?: string;
   toolCalls?: ToolCall[];
 }
 
